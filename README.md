@@ -15,6 +15,8 @@ Sitio estático (un solo archivo `index.html`) publicado en DigitalOcean App Pla
 
 ## Qué editar en `index.html`
 
-- `SISTEMAS`: dirección (`url`) de cada sistema para el botón **Ingresar**. GasMapa usa la dirección principal de su sitio en Netlify.
+- `SISTEMAS`: nombre y dirección (`url`) de cada sistema. Se usa en el botón **Ingresar** y en la sección **Aplicaciones**. Si `url` está vacío sale como "Próximamente".
+- `APPS`: tarjetas de la sección **Aplicaciones en línea** (`#aplicaciones`): sector, texto y funciones de Red Avance, Planillas, VA Produce, TamboAlerta y Metrado.
+- `CONTA`: bloques del recuadro destacado de **Conta Veritas** (`#contabilidad`).
 - `PRUEBAS`: programas con prueba, días de prueba y si ya están `enLinea`.
 - `PRECIOS_URL`: enlace CSV de la hoja de Google con los precios.
