@@ -51,13 +51,13 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:va
 .logo-mark{width:44px;height:44px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;border:1px solid var(--line)}
 .nav-links{display:flex;gap:20px;margin-left:auto;font-size:15px}
 .nav-links a{text-decoration:none;color:var(--muted);white-space:nowrap}
-@media (max-width:1180px){.nav-links{gap:12px;font-size:14px}.nav-links a[href="#comparar"],.nav-links a[href="#como"]{display:none}}
+@media (max-width:1400px){.nav-links{gap:14px;font-size:14.5px}.nav-links a[href="#comparar"],.nav-links a[href="#como"]{display:none}}
 .nav-links a:hover{color:var(--ink)}
 .cart-btn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:500}
 .cart-count{background:var(--gold);color:#1a1205;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;font-family:var(--f-mono)}
 .login-btn{border:0;cursor:pointer;text-decoration:none;font-weight:600;font-size:15px;color:var(--on-green);background:var(--green);border-radius:999px;padding:8px 16px;white-space:nowrap}
 .login-btn:hover{filter:brightness(1.08)}
-@media (max-width:960px){.nav-links{display:none}.login-btn{margin-left:auto}}
+@media (max-width:1060px){.nav-links{display:none}.login-btn{margin-left:auto}}
 @media (max-width:480px){.logo{font-size:12.5px;letter-spacing:.02em;gap:7px}.logo-mark{width:36px;height:36px}.cart-label{display:none}.nav{gap:8px}.login-btn{padding:7px 12px;font-size:14px}.cart-btn{padding:7px 10px}}
 
 /* Hero */
@@ -255,6 +255,7 @@ footer{padding-block:40px 28px;border-top:1px solid var(--line);font-size:14px;c
 .form-err a{color:var(--green);font-weight:600}
 .hp{position:absolute;left:-9999px}
 main{overflow-x:clip}
+.nav .logo{flex-shrink:0}
 /* Aplicaciones en línea */
 .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media (max-width:960px){.apps{grid-template-columns:repeat(2,1fr)}}
@@ -268,7 +269,7 @@ main{overflow-x:clip}
 .app .dom{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
 .app .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
 .app .acts .btn{flex:1;justify-content:center;padding:10px 14px;font-size:14.5px;white-space:nowrap}
-.conta{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start;margin-bottom:40px;padding:32px;border-radius:16px;background:#1B3384;color:#fff}
+.conta{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start;margin-bottom:40px;padding:32px;border-radius:16px;background:#1B3384;color:#fff}
 @media (max-width:860px){.conta{grid-template-columns:1fr;padding:24px}}
 .conta .eyebrow{color:var(--gold)}
 .conta h3{font-size:clamp(26px,3.2vw,36px);font-weight:800}
@@ -281,7 +282,9 @@ main{overflow-x:clip}
 @media (max-width:480px){.conta-mods{grid-template-columns:1fr}}
 .conta-mods div{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .conta-mods h4{margin:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:500}
-.conta-mods p{font-size:14px;opacity:.9}
+.conta-mods ul{margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:4px;opacity:.92}
+.conta-facts{display:flex;flex-wrap:wrap;gap:8px}
+.conta-facts span{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.04em;border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:4px 8px}
 </style>
 
 <header>
@@ -385,7 +388,9 @@ main{overflow-x:clip}
           <span class="eyebrow">Nuestro sistema más avanzado</span>
           <h3>Conta Veritas: el sistema de contabilidad</h3>
           <span class="live">En línea · conta.veritas-advisors.net</span>
-          <p>Nuestra actividad principal es la contabilidad, la teneduría de libros, la auditoría y la consultoría fiscal. Conta Veritas nace de ese trabajo diario: un sistema contable en internet, pensado por contadores para cumplir con SUNAT, cuadrar los libros y entregar información clara a la gerencia.</p>
+          <p>Nuestra actividad principal es la contabilidad, la auditoría y la consultoría fiscal. Conta Veritas nace de ese trabajo diario: un sistema contable web que lleva varias empresas a la vez y, en cada una, compras y ventas, tesorería, planillas, almacén, activos fijos, libros, estados financieros y el cumplimiento ante SUNAT.</p>
+          <p>Lo que viene de SUNAT (SIRE, comprobantes electrónicos, constancias, PLAME, recibos por honorarios) y lo que ya tienes en CONCAR se trae una sola vez, se cruza y no se duplica.</p>
+          <div class="conta-facts"><span>Multiempresa</span><span>SIRE · PLE · PLAME</span><span>Compatible con CONCAR</span><span>Respaldo diario</span></div>
           <div class="ctas">
             <a class="btn btn-gold" href="https://conta.veritas-advisors.net/" target="_blank" rel="noopener">Entrar a Conta Veritas</a>
             <button class="btn btn-ghost" data-trial="contable">Pedir una demo</button>
@@ -747,12 +752,16 @@ function renderSistemas(){
       ${x.url?`<a class="sys-go" href="${x.url}" target="_blank" rel="noopener">Entrar</a>`:'<span class="sys-soon">Próximamente</span>'}
     </div>`).join('');
 }
-/* Conta Veritas: bloques de la sección destacada (título, texto). */
+/* Conta Veritas: módulos reales del sistema (estado al 30/11/2026). Cada bloque: [título, [funciones]]. */
 const CONTA=[
-  ['Plan de cuentas','Plan contable general empresarial, listo para registrar desde el primer día.'],
-  ['Libros electrónicos','Libros electrónicos PLE para presentar a SUNAT.'],
-  ['Estados financieros','Balance general y estado de resultados listos para la gerencia.'],
-  ['Varias empresas','Lleva la contabilidad de varias empresas con una sola licencia.']
+  ['Cartera de empresas',['Multiempresa: todas tus empresas en un solo entorno','Monitor con el avance, lo pendiente y los vencimientos de cada una','Tablero por empresa: compras, ventas, por pagar, por cobrar y alertas']],
+  ['Compras y ventas',['Descarga del SIRE de SUNAT y contabilización en lote','Lectura de XML/PDF y validación de comprobantes en SUNAT','Cuenta sugerida por proveedor; ventas con detracción, factoring y cobranzas']],
+  ['Tesorería y asientos',['Cobros, pagos y caja chica con subdiarios de ingresos y egresos','Cuentas por pagar y por cobrar, con notas de crédito al pagar','Vouchers con numeración como CONCAR y destinos automáticos']],
+  ['Planillas y honorarios',['Planilla PLAME del mes y archivos para el PDT','R08, boletas de pago y asiento de planilla (35)','Recibos por honorarios desde el TXT de SUNAT (subdiario 15)']],
+  ['Almacén y activos',['Ingreso de compras desde el XML, kardex, salidas y guías','Costo de ventas','Activos fijos y su depreciación']],
+  ['Reportes y cierre',['Libro diario, libro mayor y balance de comprobación','Análisis de cuenta por tercero y documento, pendientes para cerrar','Estado de situación financiera, estado de resultados e informe gerencial']],
+  ['Cumplimiento SUNAT',['Libros electrónicos PLE','PDT 621, SIRE, PLAME y AFP por mes, con lectura de constancias','Asiento de pago sugerido y capacidad operativa del proveedor (bancarización)']],
+  ['Trae tu contabilidad de CONCAR',['Importa plan de cuentas, anexos y vouchers, y exporta a CONCAR','Vincula cada factura a su voucher de CONCAR: nada se registra dos veces','Usuarios por rol y respaldo diario de la base de datos']]
 ];
 function renderApps(){
   const app=id=>SISTEMAS.find(s=>s.id===id)||{};
@@ -769,7 +778,7 @@ function renderApps(){
         <a class="btn btn-ghost" href="${waLink(`Hola Veritas Advisors, quiero información de ${x.nombre}.`)}" target="_blank" rel="noopener">Pedir información</a>
       </div>
     </article>`}).join('');
-  document.getElementById('contaMods').innerHTML=CONTA.map(m=>`<div><h4>${m[0]}</h4><p>${m[1]}</p></div>`).join('');
+  document.getElementById('contaMods').innerHTML=CONTA.map(m=>`<div><h4>${m[0]}</h4><ul>${m[1].map(f=>`<li>${f}</li>`).join('')}</ul></div>`).join('');
 }
 function openLogin(o){document.getElementById('sysPanel').hidden=!o}
 document.getElementById('openLogin').onclick=()=>openLogin(document.getElementById('sysPanel').hidden);
